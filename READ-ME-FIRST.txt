@@ -1,0 +1,5 @@
+EASIEST: upload build-apk.yml to a new GitHub repo, then rename it to .github/workflows/build-apk.yml (it contains everything).
+FULL PROJECT: upload everything inside the folder nidhis-universe (keep .github).
+Then Settings > Actions > General > Read and write permissions > Save.
+APK: https://github.com/USERNAME/nidhis-universe/releases/latest/download/Nidhi-Universe.apk
+Login: nidhi / 262
